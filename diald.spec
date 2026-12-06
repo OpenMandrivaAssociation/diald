@@ -39,9 +39,9 @@ compiled, either into the kernel or as a module.
 
 %prep
 %setup -q
-%patch3 -p0
-%patch4 -p1 -b .mdk
-%patch5 -p1 -b .glibc2.4
+%patch 3 -p0
+%patch 4 -p1 -b .mdk
+%patch 5 -p1 -b .glibc2.4
 
 %build
 %configure2_5x	--localstatedir=/var
